@@ -28,4 +28,4 @@ data/diabetes_prediction_dataset.csv
 
 ## Source
 
-Add the link to where you downloaded the dataset (for example Kaggle) here.
+[Kaggle link to download dataset.](https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset)
