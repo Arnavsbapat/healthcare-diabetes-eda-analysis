@@ -74,10 +74,7 @@ pip install -r requirements.txt
 jupyter notebook Healtcare_Diabaties_EDA_Analysis.ipynb
 ```
 
-> **Note:** the notebook was written in Google Colab and reads the data from `/content/diabetes_prediction_dataset.csv`. When running locally, change that line to:
-> ```python
-> df = pd.read_csv("data/diabetes_prediction_dataset.csv")
-> ```
+> 
 
 ## 📁 Project Structure
 
