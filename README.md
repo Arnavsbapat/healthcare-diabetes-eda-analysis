@@ -60,8 +60,8 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · XGBoost ·
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/Arnavsbapat/healthcare-diabetes-eda-analysis.git
+cd healthcare-diabetes-eda-analysis
 
 # 2. (Optional) create a virtual environment
 python -m venv venv
